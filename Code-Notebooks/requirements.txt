@@ -1,0 +1,30 @@
+# Notebook dependencies — install with:
+#   uv pip install -r Code-Notebooks/requirements.txt
+
+# Core LLM SDKs
+openai
+python-dotenv
+tiktoken
+instructor
+pydantic
+litellm
+
+# Jupyter
+ipykernel
+jupyterlab
+notebook
+
+# Data & numerics
+numpy
+matplotlib
+scikit-learn
+datasets
+
+# Document processing & RAG
+pymupdf
+rank_bm25
+langchain-openai
+llama-index
+llama-index-llms-openai
+llama-index-embeddings-openai
+ragas
